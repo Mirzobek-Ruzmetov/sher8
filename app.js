@@ -1,21 +1,22 @@
-let ism = "Mirzobek";
-let yosh = 16;
+const PI = 3.141592653589793;
+PI = 3.14;      // This will give an error
+PI = PI + 10;   // This will also give an error
 
-console.log("Salom " + ism);
-console.log("Yoshing: " + yosh);
+const PI = 3.14159265359;
 
-let a = 8;
-let b = 4;
+const PI;
+PI = 3.14159265359;
 
-let kopaytma = a * b;
-console.log("Ko'paytma: " + kopaytma);
+// You can create a constant array:
+const cars = ["Saab", "Volvo", "BMW"];
 
-function salomBer() {
-  console.log("Assalomu alaykum!");
-}
+// You can change an element:
+cars[0] = "Toyota";
 
-salomBer();
+// You can add an element:
+cars.push("Audi");
 
-let sonlar = [1, 2, 3];
-console.log(sonlar[0]);
-console.log(sonlar[1]);
+const cars = ["Saab", "Volvo", "BMW"];
+
+cars = ["Toyota", "Volvo", "Audi"];    // ERROR
+
